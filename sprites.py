@@ -219,6 +219,32 @@ jumping_lp_frames = [
     (1186, 2357, 84, 86),
     (1271, 2357, 84, 86),
 ]
+jumping_mp_frames = [
+    (320, 2476,  90, 84),   # windup (5th sprite)
+    (411, 2480,  80, 80),
+    (492, 2479, 141, 81),   # fist fully out, motion streaks
+    (634, 2479, 129, 81),
+    (764, 2479, 126, 81),
+    (891, 2456,  90, 104),  # retracting
+]
+
+jumping_mk_frames = [
+    (444,  2581,  73, 81),   # knees tucking up
+    (518,  2588,  76, 74),
+    (595,  2589,  78, 73),   # leg starting to extend
+    (674,  2594, 123, 68),   # kick extending
+    (798,  2589, 118, 73),   # full extension
+    (917,  2591, 118, 71),
+    (1036, 2592, 118, 70),
+]
+jumping_hk_frames = [
+    (188, 2680,  73, 91),   # windup, knees tucked
+    (262, 2684,  69, 87),
+    (332, 2690, 126, 81),   # leg swinging out
+    (459, 2689, 117, 82),   # full kick extension
+    (577, 2688,  91, 83),   # retracting
+    (669, 2679,  54, 92),   # pulled back in
+]
 statesprites = {
     "idle" : idle_frames,
     "walking" : walk_frames,
@@ -239,6 +265,9 @@ attacksprites = {
     "cr lk" : crouching_lk_frames,
     "cr hk" : crouching_hk_frames,
     "ju lp" : jumping_lp_frames,
+    "ju mp" : jumping_mp_frames,
+    "ju mk" : jumping_mk_frames,
+    "ju hk" : jumping_hk_frames,
     "sakotsu wari" : sakotsu_wari_frames,
     "kyuubi kudaki" : kyuubi_kudaki_frames,
     "dash forwards" : forward_dash_frames,

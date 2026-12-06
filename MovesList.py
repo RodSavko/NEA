@@ -235,14 +235,50 @@ j_lp = Move(
     ("airborne")
 )
 
+j_mp = Move(
+    "ju mp",
+    "j",
+    1,
+    3, 9, 0,
+    (38, 30),
+    0, 0,
+    15, 0,
+    90, 7,
+    40,
+    ("airborne")
+)
 
+j_mk = Move(
+    "ju mk",
+    "k",
+    1,
+    6, 8, 0,
+    (45, 30),
+    0, 0,
+    15, 0,
+    85, 7,
+    80,
+    ("airborne")
+)
+j_hk = Move(
+    "ju hk",
+    "l",
+    1,
+    12, 6, 0,
+    (50, 35),
+    0, 0,
+    20, 0,
+    120, 11,
+    85,
+    ("airborne")
+)
 
 dashbackwards = Move("dash backwards","44",3,0,15,0, 0, -15)
 dashforwards = Move("dash forwards","66",3,0,15,0,0,15)
 jump = Move("jump", "8",1,3,1,0,0,0,35, startstates=("idle","walking"))
 
 
-MoveList = (st_lp,cr_lp,st_mp,st_hp,cr_hp,st_lk,cr_lk,st_mk,st_hk,cr_hk,sakotsu_wari,kyuubi_kudaki,dashbackwards,dashforwards,jump,j_lp)
+MoveList = (st_lp,cr_lp,st_mp,st_hp,cr_hp,st_lk,cr_lk,st_mk,st_hk,cr_hk,sakotsu_wari,kyuubi_kudaki,dashbackwards,dashforwards,jump,j_lp,j_mp,j_mk,j_hk)
 
 
 
